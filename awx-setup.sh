@@ -51,7 +51,7 @@ EOF
 		kubectl apply -k .
 		;;
 	watch-k8s)
-		watch kubectl get all
+		watch 'kubectl get all'
 		;;
 	logs-awx)
 		kubectl logs -f deployments/awx-operator-controller-manager -c awx-manager
