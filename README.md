@@ -23,14 +23,10 @@ This script automates:
 ### 1. Setting up the Script
 
 1. Clone the repo:
+2. 
+3. Set the variables in the script according to your needs
 
-```bash
-https://github.com/homelab-2025/awx-local-playground.git
-```
-
-2. Set the variables in the script according to your needs
-
-3. Make `awx-setup.sh` executable:
+4. Make `awx-setup.sh` executable:
 
 ```bash
 chmod +x awx-setup.sh
