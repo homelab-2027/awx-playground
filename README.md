@@ -1,6 +1,6 @@
 # AWX Setup with AWX Operator
 
-> Installation can be done in a simpler way using Helm: https://github.com/ansible/awx-operator
+> Installation can now be done in a simpler way using Helm: https://github.com/ansible/awx-operator
 
 This guide will walk you through setting up AWX, the web-based user interface for Ansible, using the AWX Operator on a Kubernetes cluster.
 
